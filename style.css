@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+
+}
+
+body{
+    background-color: #f4f7fa;
+    
+
+}
+
+header{
+    background-color:#0041cf;
+    color:white;
+    padding: 10px;
+    text-align: center;
+    font-family: fantasy;
+    letter-spacing: 4px;
+    -webkit-text-stroke: 0.1px black;
+
+
+}
+
+.container{
+    text-align: center;
+    font-family:fantasy;
+    letter-spacing: 2px;
+    margin: 10px;
+    
+
+
+
+}
+
+.box{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    margin: 20px;
+    gap: 15px;
+    
+}
+
+.modelos{
+    text-align: center;
+    margin: 75px;
+    font-family: fantasy;
+    letter-spacing: 2px;
+    color: orange;
+    
+}    
+
+.video{
+    text-align: center;
+    margin: 0%;
+    background-color: #0041cf;
+}
+
+.Sobre{
+    text-align: center;
+    font-family:sans-serif;
+    background-color: #0041cf;
+    color: orange;
+    
+
+}
+
+.card{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.redes{
+    text-align: center;
+    background-color: rgb(20, 19, 19);
+}
+
+.contato{
+    text-align: center;
+    color:white;
+    background-color: rgb(20, 19, 19);
+    font-family: sans-serif;
+}
+
+.empresa{
+    text-align: center;
+    margin: 15px;
+    font-family:sans-serif;
+    letter-spacing: 2px;
+}
+
+.direitos{
+    text-align: center;
+    background-color: rgb(20, 19, 19);
+    color: white;
+    font-family: sans-serif;
+}
